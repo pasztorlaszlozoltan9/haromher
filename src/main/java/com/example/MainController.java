@@ -1,3 +1,13 @@
+/*
+* File: MainController.java
+* Author: Pásztor László
+* Copyright: 2026, Pásztor László
+* Group: Szoft/II/E
+* Date: 2026-03-30
+* Github: https://github.com/pasztorlaszlozoltan9/haromher
+* Licenc: MIT
+*/
+
 package com.example;
 
 import javafx.event.ActionEvent;
