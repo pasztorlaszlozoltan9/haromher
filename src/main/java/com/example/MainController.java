@@ -30,6 +30,7 @@ public class MainController {
         
         Double area = Triangle.calcArea(aSide, bSide, cSide);
         areaField.setText(area.toString());
+        Storage.writeContent(area.toString());
 
     }
 
